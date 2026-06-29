@@ -22,5 +22,4 @@ Turn on **Always on top** (top-right). It keeps the Probe above other windows so
 you can read button numbers while binding.
 
 **Is it free? Can I share it?**
-It's free to use. It is **not** open source — please don't redistribute, modify,
-reverse-engineer, or rebrand it. See the license that ships with the app.
+It's free to use. Yes, you can share it.  You can even share it with your commercial customers, just so long as you don't modify, rebrand, or reverse engineer it. 
