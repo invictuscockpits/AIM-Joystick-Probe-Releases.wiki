@@ -1,0 +1,7 @@
+- [[Home]]
+- [[Getting Started]]
+- [[Reading Your Controller]]
+- [[Test-All Mode]]
+- [[AIM Ghost Joysticks]]
+- [[Updates]]
+- [[FAQ]]
